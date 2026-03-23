@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Claude
+.claude/
+
+# Too large for Git LFS (>2GB)
+data/dm_kpi_nokia_lte_match_date.csv
